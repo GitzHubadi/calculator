@@ -16,7 +16,7 @@ submit the final CI run as a separate PDF or screenshot.
 
 ## 1. Starting point and Git review
 
-- Starting commit: c4113e899ca6ef476060e7c481cc3d54686fcbf9
+- Starting commit: [c4113e899ca6ef476060e7c481cc3d54686fcbf9]
 - Reused lab files, tests and examples: [identify and acknowledge]
 - Feature branch and PR: [name, URL and saved PR file in evidence/]
 - Self-review: [what you checked in the diff and the outcome]
@@ -28,7 +28,7 @@ missing feature is acceptable; retain the test in the final suite.
 
 - Requirement and retained test: [R number, test file/function]
 - Expected result and actual failure: [your explanation]
-- Before/fix commits: [81573c2,]
+- Before/fix commits: [d96736c13dca3b901ddd270217082bdb70be6cc4]
 - Failing/passing local runs: [commands, outcomes and saved log paths]
 - Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/]
 - CI diagnosis: [event, runner, job, failed step and useful log message]
