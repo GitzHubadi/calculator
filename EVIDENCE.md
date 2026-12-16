@@ -28,7 +28,7 @@ missing feature is acceptable; retain the test in the final suite.
 
 - Requirement and retained test: [R number, test file/function]
 - Expected result and actual failure: [your explanation]
-- Before/fix commits: [hashes]
+- Before/fix commits: [81573c2,]
 - Failing/passing local runs: [commands, outcomes and saved log paths]
 - Failing/passing CI runs: [URLs, matching commit hashes and saved files in evidence/]
 - CI diagnosis: [event, runner, job, failed step and useful log message]

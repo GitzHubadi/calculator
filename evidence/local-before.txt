@@ -2,16 +2,6 @@
 platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.6.0 -- /opt/python-venv/sccm-4910/bin/python3
 cachedir: .pytest_cache
 rootdir: /home/yindom/h-drive/calculator
-collecting ... collected 0 items / 1 error
+collecting ... collected 0 items
 
-==================================== ERRORS ====================================
-__________________ ERROR collecting test_batch_calculator.py ___________________
-test_batch_calculator.py:2: in <module>
-    process_calculation("add","4","6")
-batch_calculator.py:22: in process_calculation
-    raise NotImplementedError("Complete process_calculation for the coursework")
-E   NotImplementedError: Complete process_calculation for the coursework
-=========================== short test summary info ============================
-ERROR test_batch_calculator.py - NotImplementedError: Complete process_calcul...
-!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
-=============================== 1 error in 0.09s ===============================
+============================ no tests ran in 0.06s =============================
