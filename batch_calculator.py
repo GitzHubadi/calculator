@@ -32,7 +32,7 @@ def process_calculation(operation, a_text, b_text):
         elif operation == "multiply":
             # Get result of multiplication and return the appropiate tuple
             return ("OK",multiply(a_text,b_text),"")
-        elif operation == "division":
+        elif operation == "divide":
             if b_text == 0:
                 # Can not divide by zero return ERROR            
                 return ("ERROR","","DIVISION_BY_ZERO")
