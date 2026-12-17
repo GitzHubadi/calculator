@@ -22,7 +22,9 @@ def process_calculation(operation, a_text, b_text):
     try:
         a_text = int(a_text)
         b_text = int(b_text)
-
+        if abs(a_text) > 1000 or abs(b_text) > 1000:
+            raise ValueError("Integer value out of range")
+        operation = operation.strip() # Strip white spaces
         if operation == "add":
             # Get result of addition and return the appropiate tuple
             return ("OK",add(a_text,b_text),"")
