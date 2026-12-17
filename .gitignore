@@ -3,3 +3,4 @@ __pycache__/
 .env
 keep-demo.log
 SUBMISSION.template.txt
+local-test.txt
