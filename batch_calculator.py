@@ -29,7 +29,7 @@ def process_calculation(operation, a_text, b_text):
         elif operation == "subtract":
             # Get result of subtraction and return the appropiate tuple
             return ("OK",subtract(a_text,b_text),"")
-        elif operation == "multiplication":
+        elif operation == "multiply":
             # Get result of multiplication and return the appropiate tuple
             return ("OK",multiply(a_text,b_text),"")
         elif operation == "division":
@@ -46,4 +46,4 @@ def process_calculation(operation, a_text, b_text):
         return ("ERROR","","INVALID_NUMBER")
     except:
         # Code has issues
-        return False
+        return (False,False,False)
