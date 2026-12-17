@@ -1,0 +1,2 @@
+Record 5: INVALID_NUMBER
+Processed 6 records: 5 succeeded, 1 failed.

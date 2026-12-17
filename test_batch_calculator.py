@@ -5,7 +5,7 @@ import pytest
         (process_calculation("add","4","6"),("OK",10.0,"")),
         (process_calculation("subtract","2","5"),("OK",-3.0,"")),
         (process_calculation("multiply","4","2"),("OK",8.0,"")),
-        (process_calculation("divide","5","2"),("OK",2.5,"")),
+        (process_calculation("divide","5","2"),("OK",2.56,"")),
         (process_calculation("   divide   ","5","2"),("OK",2.5,"")),
         (process_calculation("power","4","3"),("ERROR","","UNKNOWN_OPERATION")),
         (process_calculation("divide","19","0"),("ERROR","","DIVISION_BY_ZERO")),
@@ -15,7 +15,5 @@ import pytest
     ],
 )
 def test_process_calculation(test_input,expected):
-    #result = function == tuple
-    assert test_input == expected, f"{function} != {tuple}"
-    # if not result:
-    #     raise AssertionError(f"{function} != {tuple}")
+    assert test_input == expected, f"{test_input} is NOT equal to {expected}"
+
