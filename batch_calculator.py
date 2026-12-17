@@ -22,18 +22,20 @@ def process_calculation(operation, a_text, b_text):
     try:
         a_text = int(a_text)
         b_text = int(b_text)
-
+        if abs(a_text) > 1000 or abs(b_text) > 1000:
+            raise ValueError("Integer value out of range")
+        operation = operation.strip() # Strip white spaces
         if operation == "add":
             # Get result of addition and return the appropiate tuple
             return ("OK",add(a_text,b_text),"")
         elif operation == "subtract":
             # Get result of subtraction and return the appropiate tuple
             return ("OK",subtract(a_text,b_text),"")
-        elif operation == "multiplication":
+        elif operation == "multiply":
             # Get result of multiplication and return the appropiate tuple
             return ("OK",multiply(a_text,b_text),"")
-        elif operation == "division":
-            if a_text == 0 or b_text == 0:
+        elif operation == "divide":
+            if b_text == 0:
                 # Can not divide by zero return ERROR            
                 return ("ERROR","","DIVISION_BY_ZERO")
             # Get result of division and return the appropiate tuple
@@ -46,4 +48,4 @@ def process_calculation(operation, a_text, b_text):
         return ("ERROR","","INVALID_NUMBER")
     except:
         # Code has issues
-        return False
+        return (False,False,False)

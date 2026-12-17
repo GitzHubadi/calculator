@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.6.0 -- /opt/python-venv/sccm-4910/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/yindom/h-drive/calculator
+collecting ... collected 0 items / 1 error
+
+==================================== ERRORS ====================================
+__________________ ERROR collecting test_batch_calculator.py ___________________
+test_batch_calculator.py:5: in <module>
+    assert process_calculation("multiply","4","2") == ("OK",8.0,"")
+E   AssertionError: assert ('ERROR', '', 'UNKNOWN_OPERATION') == ('OK', 8.0, '')
+E    +  where ('ERROR', '', 'UNKNOWN_OPERATION') = <function process_calculation at 0x7eda776f1580>('multiply', '4', '2')
+=========================== short test summary info ============================
+ERROR test_batch_calculator.py - AssertionError: assert ('ERROR', '', 'UNKNOW...
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+=============================== 1 error in 0.08s ===============================
